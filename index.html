@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameZone - Jogos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎮 GameZone</div>
+    <button id="themeBtn">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span>SEU PORTAL DE JOGOS</span>
+      <h1>Escolha seu jogo e divirta-se!</h1>
+      <p>Jogos simples, rápidos e gratuitos para jogar direto no navegador.</p>
+    </section>
+
+    <section class="games">
+      <article class="card">
+        <div class="icon">🖱️</div>
+        <h2>Click Master</h2>
+        <p>Clique o máximo que conseguir em 10 segundos.</p>
+        <button class="play" data-game="clicker">Jogar</button>
+      </article>
+
+      <article class="card">
+        <div class="icon">⚡</div>
+        <h2>Reflexo</h2>
+        <p>Espere a tela mudar e clique o mais rápido possível.</p>
+        <button class="play" data-game="reaction">Jogar</button>
+      </article>
+
+      <article class="card">
+        <div class="icon">🔢</div>
+        <h2>Adivinhe o Número</h2>
+        <p>Tente descobrir o número secreto entre 1 e 100.</p>
+        <button class="play" data-game="guess">Jogar</button>
+      </article>
+    </section>
+
+    <section id="gameArea" class="game-area hidden">
+      <button id="closeGame" class="close">✕</button>
+      <div id="gameContent"></div>
+    </section>
+  </main>
+
+  <footer>© 2026 GameZone • Feito para jogar no navegador</footer>
+  <script src="script.js"></script>
+</body>
+</html>
